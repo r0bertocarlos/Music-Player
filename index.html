@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="player">
+      <h2>Music Player</h2>
+
+      <div class="upload">
+        <input type="file" id="fileInput" accept="audio/*" />
+        <label for="fileInput">Upload Music</label>
+      </div>
+
+      <audio id="audio" controls preload="auto"></audio>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
